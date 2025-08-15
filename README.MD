@@ -45,7 +45,7 @@ concurrentThreads := 5        // Number of goroutines
 ```
 
 ## Usage
-1. Open a terminal and navigate to the folder containing \`dos_advanced.go\`.
+1. Open a terminal and navigate to the folder containing ``` dos_attack.go ```.
 2. Run directly:
 ```bash
 go run dos_attack.go
